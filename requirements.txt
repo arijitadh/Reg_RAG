@@ -1,0 +1,6 @@
+
+# requirements.txt
+
+pydantic>=2.7,<3
+PyYAML>=6.0
+rank-bm25

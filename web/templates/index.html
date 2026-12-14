@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reg_RAG | Regulatory Knowledge Assistant</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body><div class="layout">
+<aside class="sidebar"><div class="brand"><span class="logo">R</span><div><b>Reg_RAG</b><small>REGULATORY INTELLIGENCE</small></div></div>
+<button id="newChat" class="newchat">＋ New conversation</button>
+<label for="documentSelect">KNOWLEDGE SCOPE</label><select id="documentSelect"><option value="">All indexed documents</option><option value="CBUAE_EN_5974_VER1">CBUAE_EN_5974_VER1</option><option value="CBUAE_EN_5996_VER1">CBUAE_EN_5996_VER1</option></select>
+<div class="local"><i></i><div><b>Local knowledge base</b><small>Connected to local RAG pipeline</small></div></div>
+<div class="sidefoot">● LOCAL MODE<br><small>Private by design · No external LLM API</small></div></aside>
+<main><header><div><small>KNOWLEDGE ASSISTANT</small><h1>Regulatory Q&amp;A</h1></div><span id="apiStatus" class="pill">Checking API…</span></header>
+<section id="chatArea"><div id="welcome" class="welcome"><div class="biglogo">R</div><small>CBUAE REGULATORY KNOWLEDGE</small><h2>Ask with confidence.<br><em>Verify with evidence.</em></h2><p>Ask questions about your indexed regulatory documents. Responses are generated locally and accompanied by available source references.</p>
+<div class="suggestions"><button data-q="What are the responsibilities of the Board regarding credit risk management?"><b>Board responsibilities</b><small>Explore governance requirements</small> ↗</button><button data-q="What are the key requirements for credit risk policies?"><b>Credit risk policies</b><small>Find policy and control requirements</small> ↗</button><button data-q="What requirements apply to credit risk monitoring?"><b>Credit risk monitoring</b><small>Identify monitoring expectations</small> ↗</button></div></div><div id="messages"></div></section>
+<div class="composer-wrap"><form id="chatForm"><textarea id="question" rows="1" placeholder="Ask a regulatory question…"></textarea><button id="send" type="submit">Send ↑</button></form><div class="hint">ENTER to send · SHIFT + ENTER for a new line · Verify answers against the source document.</div></div>
+<footer><span>● Local mode</span><span>Hybrid retrieval</span><span>Cross-encoder reranker</span><span>Ollama · Local LLM</span><span>No web search</span></footer></main>
+<aside id="evidence" class="evidence"><div class="evhead"><div><small>SOURCE INSPECTION</small><h2>Evidence</h2></div><button id="closeEvidence">×</button></div><div id="evidenceBody" class="evbody">Source references and available evidence will appear here after a response.</div></aside>
+</div><script src="/static/js/chat.js"></script></body></html>
